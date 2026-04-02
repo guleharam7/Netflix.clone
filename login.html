@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix - Sign In</title>
+    <link rel="stylesheet" href="login-style.css">
+</head>
+<body>
+    <div class="login-wrapper">
+        <header>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix">
+        </header>
+
+        <div class="login-box">
+            <h1>Enter your info to sign in</h1>
+            <p class="subtitle">Or get started with a new account.</p>
+            
+            <form id="loginForm">
+                <div class="input-container">
+                    <input type="text" id="userIdentifier" required>
+                    <label>Email or mobile number</label>
+                </div>
+                
+                <button type="submit" class="continue-btn">Continue</button>
+            </form>
+
+            <div class="help-section">
+                <a href="#" class="get-help">Get Help <span>^</span></a>
+                <a href="#" class="forgot-link">Forgot email or mobile number?</a>
+                <a href="#" class="learn-more">Learn more about sign-in</a>
+            </div>
+
+            <p class="captcha-note">
+                This page is protected by Google reCAPTCHA to ensure you're not a bot.
+            </p>
+        </div>
+    </div>
+
+    <footer class="login-footer">
+    <div class="footer-wrapper">
+        <p class="footer-top">Questions? <a href="#">Contact us.</a></p>
+        
+        <div class="footer-links">
+            <ul>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Cookie Preferences</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Corporate Information</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Terms of Use</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Privacy</a></li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+    <script src="login-app.js"></script>
+</body>
+</html>
